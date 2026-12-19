@@ -1,0 +1,142 @@
+[
+  {
+    "id": "792c89a09b9e48ab99ee15cf7301a745",
+    "owner": "ngocdiep",
+    "date": "2026-11-13",
+    "weight": 59.0,
+    "height": 157.0
+  },
+  {
+    "id": "bef226dd709b40378c4c170521312981",
+    "owner": "ngocdiep",
+    "date": "2026-11-20",
+    "weight": 58.8,
+    "height": 157.0
+  },
+  {
+    "id": "2a87a4823273430c866f637cc635bd4c",
+    "owner": "ngocdiep",
+    "date": "2026-11-27",
+    "weight": 58.5,
+    "height": 157.0
+  },
+  {
+    "id": "b3e0bf5ebc9c41bbb130d13fc3275bf6",
+    "owner": "ngocdiep",
+    "date": "2026-12-04",
+    "weight": 58.2,
+    "height": 157.0
+  },
+  {
+    "id": "2f4f586aa33f40be8837cabcb28d12b6",
+    "owner": "ngocdiep",
+    "date": "2026-12-13",
+    "weight": 58.0,
+    "height": 157.0
+  },
+  {
+    "id": "8f3813103c9046daa2cc50ab5e7e77ca",
+    "owner": "thuydung",
+    "date": "2026-11-13",
+    "weight": 44.0,
+    "height": 157.0
+  },
+  {
+    "id": "0836c59989d646aaaf516ae27996f539",
+    "owner": "thuydung",
+    "date": "2026-11-20",
+    "weight": 44.2,
+    "height": 157.0
+  },
+  {
+    "id": "7629433593fb4e888c5e74c57718fa5a",
+    "owner": "thuydung",
+    "date": "2026-11-27",
+    "weight": 44.5,
+    "height": 157.0
+  },
+  {
+    "id": "517e7be42bcd406f921478954a34ddf4",
+    "owner": "thuydung",
+    "date": "2026-12-04",
+    "weight": 44.8,
+    "height": 157.0
+  },
+  {
+    "id": "65e774cf78b7458f935fb559a87d1638",
+    "owner": "thuydung",
+    "date": "2026-12-13",
+    "weight": 45.0,
+    "height": 157.0
+  },
+  {
+    "id": "fdebe33cccf14d65a1ad64b361504f32",
+    "owner": "huyenny",
+    "date": "2026-11-13",
+    "weight": 44.0,
+    "height": 157.0
+  },
+  {
+    "id": "02ac37fd023448e2a0ecb441e8d30385",
+    "owner": "huyenny",
+    "date": "2026-11-20",
+    "weight": 44.2,
+    "height": 157.0
+  },
+  {
+    "id": "b2d7077ea35343748282d58bcfd6d8d1",
+    "owner": "huyenny",
+    "date": "2026-11-27",
+    "weight": 44.5,
+    "height": 157.0
+  },
+  {
+    "id": "41e8034de6e840afb26f81e27fa5deee",
+    "owner": "huyenny",
+    "date": "2026-12-04",
+    "weight": 44.8,
+    "height": 157.0
+  },
+  {
+    "id": "d837c70a81874f4991ca72d65d73ee9f",
+    "owner": "huyenny",
+    "date": "2026-12-13",
+    "weight": 45.0,
+    "height": 157.0
+  },
+  {
+    "id": "bc6d71cbda9547ddba53928129427b9e",
+    "owner": "kimphung",
+    "date": "2026-11-13",
+    "weight": 39.0,
+    "height": 143.0
+  },
+  {
+    "id": "43ec8bb4131b4d9bb48d23bd90e4a7b2",
+    "owner": "kimphung",
+    "date": "2026-11-20",
+    "weight": 39.3,
+    "height": 143.0
+  },
+  {
+    "id": "1cdb6636908e4f9c9d3ad67bc258ddcd",
+    "owner": "kimphung",
+    "date": "2026-11-27",
+    "weight": 39.5,
+    "height": 143.0
+  },
+  {
+    "id": "9994b160f71b4f1b9e81b7431e19e182",
+    "owner": "kimphung",
+    "date": "2026-12-04",
+    "weight": 39.8,
+    "height": 143.0
+  },
+  {
+    "id": "2e1785352a4a4e3db6d8ad1b9635f566",
+    "owner": "kimphung",
+    "date": "2026-12-13",
+    "weight": 40.0,
+    "height": 143.0
+  }
+]

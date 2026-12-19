@@ -1,0 +1,30 @@
+[
+  {
+    "id": "25db4d081d554db6a2ecbd096d16ec24",
+    "owner": "kimphung",
+    "date": "2026-11-20",
+    "weight": 59.8,
+    "height": 157.0
+  },
+  {
+    "id": "5c8978ac2a824111b277996a6e3c1e90",
+    "owner": "kimphung",
+    "date": "2026-11-27",
+    "weight": 59.3,
+    "height": 157.0
+  },
+  {
+    "id": "9df5ad8844634f918df9a03f258d6968",
+    "owner": "kimphung",
+    "date": "2026-12-04",
+    "weight": 58.8,
+    "height": 157.0
+  },
+  {
+    "id": "a4f718067f4f4bf58be29b8c7465ca16",
+    "owner": "kimphung",
+    "date": "2026-12-11",
+    "weight": 58.4,
+    "height": 157.0
+  }
+]

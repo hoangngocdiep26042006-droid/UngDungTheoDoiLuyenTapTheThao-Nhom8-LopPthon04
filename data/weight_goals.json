@@ -1,0 +1,42 @@
+[
+  {
+    "owner": "ngocdiep",
+    "target": 55.0,
+    "start": 58.0,
+    "start_date": "2026-12-13",
+    "baseline_metric_id": "2f4f586aa33f40be8837cabcb28d12b6",
+    "adult": true,
+    "sport": "Đi bộ",
+    "level": "Trung cấp"
+  },
+  {
+    "owner": "thuydung",
+    "target": 50.0,
+    "start": 45.0,
+    "start_date": "2026-12-13",
+    "baseline_metric_id": "65e774cf78b7458f935fb559a87d1638",
+    "adult": true,
+    "sport": "Gym",
+    "level": "Mới bắt đầu"
+  },
+  {
+    "owner": "huyenny",
+    "target": 49.0,
+    "start": 45.0,
+    "start_date": "2026-12-13",
+    "baseline_metric_id": "d837c70a81874f4991ca72d65d73ee9f",
+    "adult": true,
+    "sport": "Yoga",
+    "level": "Mới bắt đầu"
+  },
+  {
+    "owner": "kimphung",
+    "target": 43.0,
+    "start": 40.0,
+    "start_date": "2026-12-13",
+    "baseline_metric_id": "2e1785352a4a4e3db6d8ad1b9635f566",
+    "adult": true,
+    "sport": "Pilates",
+    "level": "Mới bắt đầu"
+  }
+]

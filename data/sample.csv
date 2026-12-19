@@ -1,0 +1,21 @@
+﻿id,owner,date,sport,exercise,minutes,intensity
+bd27e6d6533649f7bb3c81839882c3dc,ngocdiep,2026-12-07,Đi bộ,Đi bộ nhanh,30.0,4.0
+13784fe6e2ce4abbb1453c068804e101,ngocdiep,2026-12-08,Đi bộ,Đi bộ nhanh,35.0,5.0
+3e9e0b1838d9468cbe4ededfc9e19c69,ngocdiep,2026-12-10,Đi bộ,Đi bộ nhanh,30.0,5.0
+bfa1f6b309e841868bfeea5f6312fb8c,ngocdiep,2026-12-11,Đi bộ,Đi bộ nhanh,40.0,6.0
+6ef4db65b91c411795c0b190586eba27,ngocdiep,2026-12-13,Đi bộ,Đi bộ nhanh,45.0,6.0
+5173891790d343999e11acc226454f2c,thuydung,2026-12-07,Gym,Squat,25.0,5.0
+5e30984b673741cea7de647b08aecf26,thuydung,2026-12-08,Gym,Glute Bridge,30.0,5.0
+f433b67fdc1140dc9096cdc4df091f24,thuydung,2026-12-10,Gym,Chống đẩy tường,20.0,4.0
+3b7d871c3f134f02960abf39e13bbb6d,thuydung,2026-12-11,Gym,Squat,25.0,6.0
+b2d245ad8988486e93ee84af25e80032,thuydung,2026-12-13,Gym,Glute Bridge,30.0,5.0
+f34860d48a734382a367e8f65a691461,huyenny,2026-12-07,Yoga,Yoga cơ bản,25.0,3.0
+9283b256520343ea86692e44e5d53855,huyenny,2026-12-08,Yoga,Tư thế cây,20.0,3.0
+ccbdea37640441a39f76ae2735b92ce4,huyenny,2026-12-10,Yoga,Tư thế em bé,15.0,2.0
+b88784bd65db4525b4be2353ae220730,huyenny,2026-12-11,Yoga,Yoga cơ bản,30.0,4.0
+4e169d490b374350b2bd308083471b54,huyenny,2026-12-13,Yoga,Yoga cơ bản,30.0,4.0
+06918fa3cd4f4a19b39b10d1ee67b78d,kimphung,2026-12-07,Pilates,Pilates Bridge,25.0,4.0
+50a074d13ec44ee5b0a1e36159ac8bd7,kimphung,2026-12-08,Pilates,Single Leg Stretch,20.0,4.0
+fc09ff27497c4f678ba5bd007c9aa53d,kimphung,2026-12-10,Pilates,Pelvic Curl,25.0,5.0
+95073988a72b4de49ac8e276f4e95283,kimphung,2026-12-11,Pilates,Pilates Bridge,25.0,5.0
+82c8747ad735401a968acfdbc2dc7a80,kimphung,2026-12-13,Pilates,Single Leg Stretch,25.0,4.0

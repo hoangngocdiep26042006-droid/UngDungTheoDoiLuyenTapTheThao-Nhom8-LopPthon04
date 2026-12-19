@@ -1,0 +1,12 @@
+[
+  {
+    "owner": "kimphung",
+    "target": 55.0,
+    "start": 59.8,
+    "start_date": "2026-11-20",
+    "baseline_metric_id": "25db4d081d554db6a2ecbd096d16ec24",
+    "adult": true,
+    "sport": "Đi bộ",
+    "level": "Mới bắt đầu"
+  }
+]

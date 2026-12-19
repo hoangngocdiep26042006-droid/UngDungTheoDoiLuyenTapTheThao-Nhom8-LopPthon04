@@ -1,0 +1,30 @@
+[
+  {
+    "full_name": "Hoàng Ngọc Diệp",
+    "username": "ngocdiep",
+    "email": "diep0062@gmail.com",
+    "salt": "80c16fa83049dbc59a51fec37de2b911",
+    "hash": "2664a365da196442874cfe970077fe7a486182b4836a98e037d32c29a19bf629"
+  },
+  {
+    "full_name": "Nguyễn Thị Thùy Dung",
+    "username": "thuydung",
+    "email": "dung0070@gmail.com",
+    "salt": "3f3c580aa4fbf9501dea20ce36565d14",
+    "hash": "e721594109b9767c922b99ade8509c89e882636638affe432a1ab31cf7a7511c"
+  },
+  {
+    "full_name": "Nguyễn Ánh Huyền Ny",
+    "username": "huyenny",
+    "email": "ny0254@gmail.com",
+    "salt": "842b910c40c7d303f09882129c3d460d",
+    "hash": "f02afcf3207b7aea353e1543234baaa251df7ff6fcec1a31562c6451f1a11e73"
+  },
+  {
+    "full_name": "Võ Thị Kim Phụng",
+    "username": "kimphung",
+    "email": "phung0270@gmail.com",
+    "salt": "e5e1ea7777c522fe4fff6ffe341ebb1e",
+    "hash": "4f7d747d2bbf2b5582c87f298c22476c2a1511f1107fdb0363978d95f4c1efb1"
+  }
+]
