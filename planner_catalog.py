@@ -1,0 +1,10 @@
+"""Danh mục ngoại tuyến bổ sung do nhóm biên soạn, dùng cho lịch tham khảo."""
+# sport, name, muscles, equipment, group
+EXTRA = [
+('Gym','Bird Dog','Cơ lõi, lưng','Thảm','core'),('Gym','Dead Bug','Cơ lõi','Thảm','core'),('Gym','Calf Raise','Bắp chân','Không','lower'),('Gym','Sit to Stand','Đùi, mông','Ghế','lower'),('Gym','Dumbbell Row','Lưng, tay','Tạ đơn','upper'),('Gym','Bicep Curl','Tay trước','Tạ đơn','upper'),('Gym','Dumbbell Floor Press','Ngực, tay','Tạ đơn','upper'),('Gym','Standing Shoulder Raise','Vai','Tạ đơn','upper'),
+('Calisthenics','Incline Push-up','Ngực, tay','Ghế','upper'),('Calisthenics','Standing Calf Raise','Bắp chân','Không','lower'),('Calisthenics','Standing Knee Raise','Cơ lõi','Không','core'),('Calisthenics','Wall Plank','Cơ lõi, vai','Tường','core'),
+('Yoga','Tư thế núi','Toàn thân','Không','mobility'),('Yoga','Tư thế mèo bò','Lưng','Thảm','mobility'),('Yoga','Tư thế bướm','Hông','Thảm','mobility'),('Yoga','Tư thế xác chết','Toàn thân','Thảm','mobility'),('Yoga','Xoay vai nhẹ','Vai','Không','mobility'),
+('Pilates','Heel Slides','Cơ lõi','Thảm','core'),('Pilates','Bent Knee Fall Out','Hông, cơ lõi','Thảm','core'),('Pilates','Clamshell','Mông','Thảm','lower'),('Pilates','Side Lying Leg Lift','Hông, chân','Thảm','lower'),('Pilates','Arm Circles','Vai','Thảm','upper'),
+('Đi bộ','Đi bộ thư giãn','Chân','Không','cardio'),('Đi bộ','Đi bộ tại chỗ','Chân','Không','cardio'),('Đi bộ','Đi bộ đường bằng','Chân','Không','cardio'),('Đi bộ','Đi bộ nhịp đều','Chân','Không','cardio'),('Đi bộ','Khởi động nhẹ','Toàn thân','Không','warmup'),('Đi bộ','Thả lỏng nhẹ','Toàn thân','Không','cooldown'),
+('Chạy bộ','Chạy xen kẽ đi bộ','Chân','Không','cardio'),('Chạy bộ','Chạy nhịp dễ chịu','Chân','Không','cardio'),('Đạp xe','Đạp xe nhẹ','Chân','Xe đạp','cardio'),('Đạp xe','Đạp xe nhịp đều','Chân','Xe đạp','cardio'),('Bơi lội','Bơi ếch nhẹ','Toàn thân','Hồ bơi','cardio'),('Bơi lội','Đi bộ dưới nước','Chân','Hồ bơi','cardio'),('HIIT','Side Step nhẹ','Chân','Không','cardio'),('HIIT','Step Touch nhẹ','Chân','Không','cardio'),
+]
