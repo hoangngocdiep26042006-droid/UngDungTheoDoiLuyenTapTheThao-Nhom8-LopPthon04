@@ -1,0 +1,3 @@
+PASS: select plan, fatigue block, timer controls and confirmed journal save (simulated clock)
+PASS: reschedule missed plan
+PASS: weekly report, CSV, achievement window and automatic backup

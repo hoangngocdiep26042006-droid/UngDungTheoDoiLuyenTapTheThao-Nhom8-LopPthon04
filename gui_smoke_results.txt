@@ -1,0 +1,9 @@
+GUI01: login / user navigation — PASS
+GUI02: create workout / Unicode JSON — PASS
+GUI03: update workout / selection — PASS
+GUI04: Unicode search / reset — PASS
+GUI05: goal / dashboard refresh — PASS
+GUI06: delete / confirmation — PASS
+GUI07: logout / independent accounts — PASS
+GUI11: simplified menu / personal chart — PASS
+GUI08: all pages, two sizes, no Tk callback errors — PASS

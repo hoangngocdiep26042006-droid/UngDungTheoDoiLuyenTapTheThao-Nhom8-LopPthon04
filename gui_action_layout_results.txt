@@ -1,0 +1,6 @@
+PASS scale=1.33, 1000x700: 10 buttons
+PASS scale=1.33, 1280x850: 10 buttons
+PASS scale=1.33, 1600x1000: 10 buttons
+PASS scale=2.0, 1000x700: 10 buttons
+PASS scale=2.0, 1280x850: 10 buttons
+PASS scale=2.0, 1600x1000: 10 buttons

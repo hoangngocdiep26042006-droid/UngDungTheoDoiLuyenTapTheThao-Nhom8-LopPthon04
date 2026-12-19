@@ -1,0 +1,1 @@
+PASS: reminder, pending picker, remaining minutes, and no reminder after all completed

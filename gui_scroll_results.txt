@@ -1,0 +1,1 @@
+PASS: wheel down/up over entry, combobox, label and canvas

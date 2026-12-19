@@ -1,0 +1,8 @@
+NEW GUI01: login password toggle and Tab/Shift+Tab — PASS
+NEW GUI02: registration password and confirmation toggles — PASS
+NEW GUI03: change password toggles — PASS
+NEW GUI04: BMI -> goal -> source recommendation -> plan — PASS
+NEW GUI08: plan to journal copies date, sport and exercise — PASS
+NEW GUI05: library -> journal -> 50% plan; metric -> 50% weight goal — PASS
+NEW GUI06: weight and activity charts at two sizes — PASS
+NEW GUI07: independent accounts — PASS

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+.build_env/
+build/
+dist/
+*.spec
+# Dữ liệu phát sinh cá nhân: chỉ giữ dữ liệu giả lập trong bản nộp.
+# Bỏ comment dòng dưới nếu đã dùng dữ liệu thật; không push thông tin cá nhân.
+# data/

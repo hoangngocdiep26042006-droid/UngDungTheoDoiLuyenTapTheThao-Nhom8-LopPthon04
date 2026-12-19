@@ -1,0 +1,1 @@
+GUI: preview 7 days and save 9 tasks — PASS

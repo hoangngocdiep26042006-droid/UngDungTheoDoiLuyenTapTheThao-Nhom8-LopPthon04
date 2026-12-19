@@ -1,0 +1,1 @@
+GUI: simplified menu, profile via name, API button — PASS

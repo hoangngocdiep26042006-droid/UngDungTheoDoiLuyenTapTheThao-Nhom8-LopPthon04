@@ -1,0 +1,1 @@
+PASS: empty periods, daily and weekly matched progress, unrelated exercise excluded, capped at 100%

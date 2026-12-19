@@ -1,0 +1,6 @@
+PASS 1000x700, scale=1.33: 11 buttons
+PASS 1280x850, scale=1.33: 11 buttons
+PASS 1600x1000, scale=1.33: 11 buttons
+PASS 1000x700, scale=2.0: 11 buttons
+PASS 1280x850, scale=2.0: 11 buttons
+PASS 1600x1000, scale=2.0: 11 buttons
